@@ -7,7 +7,7 @@ logging.basicConfig(format='%(asctime)s - %(name)s - %(levelname)s - %(message)s
 logger = logging.getLogger(__name__)
 
 # SIZNING TELEGRAM ID'INGIZ (ustoz)
-USTOZ_ID = 1310152561  # Bu yerga o'z telegram ID'ingizni qo'ying
+USTOZ_ID = 5700152262  # Bu yerga o'z telegram ID'ingizni qo'ying
 
 # Bot tokeni
 BOT_TOKEN = "8561165561:AAEd17EHGxiSJeuapSA8GqcKWEtYT5aD3q8"  # Bu yerga BotFather'dan olgan tokenni qo'ying
